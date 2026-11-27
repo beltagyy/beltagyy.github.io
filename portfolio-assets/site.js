@@ -77,34 +77,6 @@ for (const button of filterButtons) {
   });
 }
 
-const photo = document.querySelector(".photo-frame");
-const heroMotion = document.querySelector("#hero-motion");
-let photoInView = false;
-let heroPaused = false;
-
-function syncHeroMotion() {
-  const reduced = motionPreference.matches;
-  const enabled = !heroPaused && !reduced;
-  photo.classList.toggle("motion-ready", !reduced);
-  photo.classList.toggle("motion-running", enabled && photoInView && !document.hidden);
-  heroMotion.hidden = reduced;
-  heroMotion.textContent = heroPaused ? "Play motion" : "Pause motion";
-  heroMotion.setAttribute("aria-label", heroPaused ? "Play terminal animation" : "Pause terminal animation");
-}
-
-const photoObserver = new IntersectionObserver(([entry]) => {
-  photoInView = entry.isIntersecting;
-  syncHeroMotion();
-}, { threshold: 0.15 });
-photoObserver.observe(photo);
-heroMotion.addEventListener("click", () => {
-  heroPaused = !heroPaused;
-  syncHeroMotion();
-});
-motionPreference.addEventListener("change", syncHeroMotion);
-document.addEventListener("visibilitychange", syncHeroMotion);
-syncHeroMotion();
-
 function lorenzPath() {
   const points = [];
   const step = 0.006;
