@@ -9,15 +9,15 @@
   <meta property="og:title" content="Mohamed ElBeltagy | Cloud & AI Security">
   <meta property="og:description" content="Cloud and AI security, published research, and GPU infrastructure engineering.">
   <meta property="og:url" content="https://beltagyy.github.io/">
-  <meta property="og:image" content="https://beltagyy.github.io/portfolio-assets/gpu-aisle.webp">
+  <meta property="og:image" content="https://beltagyy.github.io/portfolio-assets/retro-terminal.webp">
   <title>Mohamed ElBeltagy | Cloud &amp; AI Security</title>
   <link rel="canonical" href="https://beltagyy.github.io/">
   <link rel="icon" href="cloud.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio-assets/site.css?v=3">
-  <script defer src="portfolio-assets/site.js?v=3"></script>
+  <link rel="stylesheet" href="portfolio-assets/site.css?v=4">
+  <script defer src="portfolio-assets/site.js?v=4"></script>
 </head>
 <body id="page-top">
   <a class="skip" href="#main">Skip to content</a>
@@ -41,6 +41,7 @@
         <p class="eyebrow hero-enter">Cloud security <span></span> AI security <span></span> Research</p>
         <h1 id="intro" class="hero-enter">Mohamed<br><em>ElBeltagy.</em></h1>
         <p class="hero-description hero-enter">I secure cloud platforms and build tools to investigate failures in AI agents. At work, I support the GPU infrastructure behind high-performance computing and AI workloads.</p>
+        <p class="hero-research hero-enter">My security research spans lightweight image encryption and how to trace failures in AI agent systems.</p>
         <div class="hero-actions hero-enter">
           <a class="button primary" href="#work">Explore my work</a>
           <a class="button secondary" href="https://www.researchgate.net/profile/Mohamed-Elbeltagy-4">ResearchGate</a>
@@ -49,14 +50,21 @@
       <div class="hero-visual">
         <figure class="photo-frame">
           <div class="photo-depth" aria-hidden="true">
-            <img src="portfolio-assets/gpu-aisle.webp" alt="" width="1320" height="880" fetchpriority="high">
-            <span class="rack-light rack-light-left"></span><span class="rack-light rack-light-right"></span>
-            <span class="aisle-light"></span><span class="image-scan"></span>
+            <img src="portfolio-assets/retro-terminal.webp" alt="" width="1320" height="880" fetchpriority="high">
+            <span class="terminal-glow"></span>
+            <div class="code-rain">
+              <span>0 A 7 1 C 0 8 E 9 3 1 B</span>
+              <span>5 1 F 0 C 7 1 A 4 E 0 9</span>
+              <span>D 3 1 7 0 A C 1 6 F 1 0</span>
+              <span>1 B 0 9 1 E 7 A 0 C 3 1</span>
+              <span>0 3 C 1 F 7 0 D 6 1 E A</span>
+            </div>
+            <span class="image-scan"></span>
           </div>
           <span class="frame-corner corner-tl"></span><span class="frame-corner corner-tr"></span>
           <span class="frame-corner corner-bl"></span><span class="frame-corner corner-br"></span>
           <button class="hero-motion" id="hero-motion" type="button" hidden>Pause motion</button>
-          <figcaption class="image-caption"><span>GPU infrastructure</span><span>HPC / AI</span></figcaption>
+          <figcaption class="image-caption"><span>Phosphor terminal</span><span>Illustration</span></figcaption>
         </figure>
       </div>
     </section>
@@ -74,6 +82,7 @@
           </figure>
           <div class="publication-list reveal" id="education">
             <p>My MSc research at the German University in Cairo explored lightweight image encryption using cellular automata, chaotic systems, and substitution boxes.</p>
+            <p>In my independent <a class="text-link" href="https://github.com/beltagyy/ai-forensics-poc">AI Forensics</a> project, I explore how audit trails can help investigators reconstruct failures across multiple agents.</p>
             <a class="publication" href="https://doi.org/10.3390/sym14030443">
               <span class="meta">SYMMETRY · 2022</span><strong>RGB Image Encryption through Cellular Automata, S-Box and the Lorenz System</strong>
             </a>
@@ -162,7 +171,15 @@
         </header>
         <ol class="timeline reveal">
           <li><span class="meta current">Senior MLOps · Current</span><h3>Baker Hughes</h3><p>HPC and GPU infrastructure with NVIDIA DGX systems and NVIDIA Run:ai for workload scheduling and resource allocation.</p></li>
-          <li><span class="meta current">Senior DevSecOps · Current</span><h3>Siemens DISW</h3><p>Cloud and Kubernetes security, with a focus on building security into platform and delivery workflows.</p></li>
+          <li>
+            <span class="meta current">Senior DevSecOps · Current</span>
+            <h3>Siemens DISW</h3>
+            <p>I work on cloud and Kubernetes security, bringing security into platform engineering and software delivery.</p>
+            <ul class="role-details">
+              <li>Harden Kubernetes environments and review access controls.</li>
+              <li>Integrate security checks into CI/CD and infrastructure workflows.</li>
+            </ul>
+          </li>
           <li><span class="meta">Senior Cloud Consultant (Lead)</span><h3>Deloitte</h3><p>Led cloud consulting work on landing zones, governance, and compliance automation for enterprise clients.</p></li>
           <li><span class="meta">SOFTWARE ENGINEERING</span><h3>Archer IRM</h3><p>Built CI/CD and infrastructure automation with Terraform and GitLab, and helped launch SaaS regions in the UAE and Canada.</p></li>
           <li><span class="meta">CLOUD ENGINEERING · DUBLIN</span><h3>Amazon Web Services</h3><p>Worked with teams operating AWS storage and edge services, including S3 and CloudFront. Built internal tools and mentored engineers.</p></li>

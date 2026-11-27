@@ -6,7 +6,7 @@ const sections = navLinks.map((link) => document.querySelector(link.hash));
 const progress = document.querySelector(".scroll-progress");
 const header = document.querySelector(".site-header");
 const timeline = document.querySelector(".timeline");
-const timelineRoles = [...timeline.querySelectorAll("li")];
+const timelineRoles = [...timeline.querySelectorAll(":scope > li")];
 let scrollFrame = 0;
 
 function updateNavigation() {
@@ -89,7 +89,7 @@ function syncHeroMotion() {
   photo.classList.toggle("motion-running", enabled && photoInView && !document.hidden);
   heroMotion.hidden = reduced;
   heroMotion.textContent = heroPaused ? "Play motion" : "Pause motion";
-  heroMotion.setAttribute("aria-label", heroPaused ? "Play data-center animation" : "Pause data-center animation");
+  heroMotion.setAttribute("aria-label", heroPaused ? "Play terminal animation" : "Pause terminal animation");
   if (!enabled) resetPhotoPosition();
 }
 
