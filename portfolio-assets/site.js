@@ -5,6 +5,8 @@ const navLinks = [...document.querySelectorAll(".site-header a[href^='#']")].fil
 const sections = navLinks.map((link) => document.querySelector(link.hash));
 const progress = document.querySelector(".scroll-progress");
 const header = document.querySelector(".site-header");
+const timeline = document.querySelector(".timeline");
+const timelineRoles = [...timeline.querySelectorAll("li")];
 let scrollFrame = 0;
 
 function updateNavigation() {
@@ -18,6 +20,13 @@ function updateNavigation() {
   for (const link of navLinks) {
     if (link.hash === `#${active?.id}`) link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");
+  }
+  const readingLine = clientHeight * 0.65;
+  const bounds = timeline.getBoundingClientRect();
+  const careerProgress = Math.min(1, Math.max(0, (readingLine - bounds.top) / bounds.height));
+  timeline.style.setProperty("--timeline-progress", careerProgress);
+  for (const role of timelineRoles) {
+    role.classList.toggle("reached", role.getBoundingClientRect().top <= readingLine);
   }
   scrollFrame = 0;
 }
