@@ -90,12 +90,6 @@ function syncHeroMotion() {
   heroMotion.hidden = reduced;
   heroMotion.textContent = heroPaused ? "Play motion" : "Pause motion";
   heroMotion.setAttribute("aria-label", heroPaused ? "Play terminal animation" : "Pause terminal animation");
-  if (!enabled) resetPhotoPosition();
-}
-
-function resetPhotoPosition() {
-  photo.style.removeProperty("--image-x");
-  photo.style.removeProperty("--image-y");
 }
 
 const photoObserver = new IntersectionObserver(([entry]) => {
@@ -110,18 +104,6 @@ heroMotion.addEventListener("click", () => {
 motionPreference.addEventListener("change", syncHeroMotion);
 document.addEventListener("visibilitychange", syncHeroMotion);
 syncHeroMotion();
-
-if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-  photo.addEventListener("pointermove", (event) => {
-    if (heroPaused || motionPreference.matches) return;
-    const bounds = photo.getBoundingClientRect();
-    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-    photo.style.setProperty("--image-x", `${x * -29}px`);
-    photo.style.setProperty("--image-y", `${y * -23}px`);
-  });
-  photo.addEventListener("pointerleave", resetPhotoPosition);
-}
 
 function lorenzPath() {
   const points = [];
