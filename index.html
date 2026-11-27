@@ -16,8 +16,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio-assets/site.css?v=2">
-  <script defer src="portfolio-assets/site.js?v=2"></script>
+  <link rel="stylesheet" href="portfolio-assets/site.css?v=3">
+  <script defer src="portfolio-assets/site.js?v=3"></script>
 </head>
 <body id="page-top">
   <a class="skip" href="#main">Skip to content</a>
@@ -28,6 +28,7 @@
         <a href="#research">Research</a>
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
+        <a href="#skills">Tools</a>
         <a href="#writing">Writing</a>
       </nav>
       <a href="#contact" class="nav-contact">Contact</a>
@@ -39,21 +40,25 @@
       <div class="hero-copy" id="about">
         <p class="eyebrow hero-enter">Cloud security <span></span> AI security <span></span> Research</p>
         <h1 id="intro" class="hero-enter">Mohamed<br><em>ElBeltagy.</em></h1>
-        <p class="hero-description hero-enter">I secure cloud platforms and build tools to investigate failures in AI agents. At Baker Hughes, I work on the GPU infrastructure behind high-performance computing and AI workloads.</p>
+        <p class="hero-description hero-enter">I secure cloud platforms and build tools to investigate failures in AI agents. At work, I support the GPU infrastructure behind high-performance computing and AI workloads.</p>
         <div class="hero-actions hero-enter">
           <a class="button primary" href="#work">Explore my work</a>
           <a class="button secondary" href="https://www.researchgate.net/profile/Mohamed-Elbeltagy-4">ResearchGate</a>
         </div>
       </div>
-      <figure class="hero-visual" aria-hidden="true">
-        <div class="photo-frame">
-          <img src="portfolio-assets/gpu-aisle.webp" alt="" width="1320" height="880" fetchpriority="high">
-          <span class="image-scan"></span>
+      <div class="hero-visual">
+        <figure class="photo-frame">
+          <div class="photo-depth" aria-hidden="true">
+            <img src="portfolio-assets/gpu-aisle.webp" alt="" width="1320" height="880" fetchpriority="high">
+            <span class="rack-light rack-light-left"></span><span class="rack-light rack-light-right"></span>
+            <span class="aisle-light"></span><span class="image-scan"></span>
+          </div>
           <span class="frame-corner corner-tl"></span><span class="frame-corner corner-tr"></span>
           <span class="frame-corner corner-bl"></span><span class="frame-corner corner-br"></span>
-          <div class="image-caption"><span>GPU infrastructure</span><span>HPC / AI</span></div>
-        </div>
-      </figure>
+          <button class="hero-motion" id="hero-motion" type="button" hidden>Pause motion</button>
+          <figcaption class="image-caption"><span>GPU infrastructure</span><span>HPC / AI</span></figcaption>
+        </figure>
+      </div>
     </section>
 
     <section id="research" class="section research">
@@ -157,17 +162,40 @@
         </header>
         <ol class="timeline reveal">
           <li><span class="meta current">Senior MLOps · Current</span><h3>Baker Hughes</h3><p>HPC and GPU infrastructure with NVIDIA DGX systems and NVIDIA Run:ai for workload scheduling and resource allocation.</p></li>
-          <li><span class="meta">Senior DevSecOps</span><h3>Siemens DISW</h3><p>Cloud and Kubernetes security, with a focus on building security into platform and delivery workflows.</p></li>
+          <li><span class="meta current">Senior DevSecOps · Current</span><h3>Siemens DISW</h3><p>Cloud and Kubernetes security, with a focus on building security into platform and delivery workflows.</p></li>
           <li><span class="meta">Senior Cloud Consultant (Lead)</span><h3>Deloitte</h3><p>Led cloud consulting work on landing zones, governance, and compliance automation for enterprise clients.</p></li>
-          <li><span class="meta">Cloud architecture</span><h3>Vodafone Egypt</h3><p>Worked on enterprise cloud deployments and cloud governance.</p></li>
           <li><span class="meta">SOFTWARE ENGINEERING</span><h3>Archer IRM</h3><p>Built CI/CD and infrastructure automation with Terraform and GitLab, and helped launch SaaS regions in the UAE and Canada.</p></li>
           <li><span class="meta">CLOUD ENGINEERING · DUBLIN</span><h3>Amazon Web Services</h3><p>Worked with teams operating AWS storage and edge services, including S3 and CloudFront. Built internal tools and mentored engineers.</p></li>
           <li><span class="meta">ENTERPRISE INFRASTRUCTURE</span><h3>Dell Technologies</h3><p>Troubleshot enterprise networking, VMware, and storage, with a focus on escalations and root cause analysis.</p></li>
         </ol>
       </div>
-      <div class="shell skill-line reveal" id="skills">
-        <h3>Technologies I work with</h3>
-        <ul aria-label="Technologies"><li>NVIDIA DGX</li><li>Run:ai</li><li>AWS</li><li>Azure</li><li>GCP</li><li>Kubernetes</li><li>Terraform</li><li>Argo CD</li><li>Python</li><li>Go</li></ul>
+    </section>
+
+    <section id="skills" class="section shell">
+      <header class="section-header reveal">
+        <div><p class="eyebrow">Technical stack</p><h2>Tools I work with.</h2></div>
+      </header>
+      <div class="tool-grid reveal">
+        <article class="tool-card">
+          <h3>HPC &amp; AI systems</h3>
+          <p>GPU platforms, scheduling, and agent services.</p>
+          <ul><li>NVIDIA DGX</li><li>NVIDIA Run:ai</li><li>Ollama</li><li>FastAPI</li></ul>
+        </article>
+        <article class="tool-card">
+          <h3>Cloud &amp; governance</h3>
+          <p>Cloud infrastructure, configuration, and policy.</p>
+          <ul><li>AWS</li><li>Azure</li><li>GCP</li><li>Terraform</li><li>Ansible</li><li>Sentinel</li></ul>
+        </article>
+        <article class="tool-card">
+          <h3>Kubernetes &amp; delivery</h3>
+          <p>Cluster operations, networking, and delivery automation.</p>
+          <ul><li>Kubernetes</li><li>Talos Linux</li><li>Cilium</li><li>Argo CD</li><li>Helm</li><li>Docker</li><li>GitLab CI/CD</li><li>GitHub Actions</li></ul>
+        </article>
+        <article class="tool-card">
+          <h3>Observability &amp; automation</h3>
+          <p>Monitoring, troubleshooting, and internal tooling.</p>
+          <ul><li>Prometheus</li><li>Grafana</li><li>eBPF</li><li>Python</li><li>Go</li><li>Bash</li></ul>
+        </article>
       </div>
     </section>
 

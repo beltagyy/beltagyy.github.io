@@ -78,19 +78,49 @@ for (const button of filterButtons) {
 }
 
 const photo = document.querySelector(".photo-frame");
+const heroMotion = document.querySelector("#hero-motion");
+let photoInView = false;
+let heroPaused = false;
+
+function syncHeroMotion() {
+  const reduced = motionPreference.matches;
+  const enabled = !heroPaused && !reduced;
+  photo.classList.toggle("motion-ready", !reduced);
+  photo.classList.toggle("motion-running", enabled && photoInView && !document.hidden);
+  heroMotion.hidden = reduced;
+  heroMotion.textContent = heroPaused ? "Play motion" : "Pause motion";
+  heroMotion.setAttribute("aria-label", heroPaused ? "Play data-center animation" : "Pause data-center animation");
+  if (!enabled) resetPhotoPosition();
+}
+
+function resetPhotoPosition() {
+  photo.style.removeProperty("--image-x");
+  photo.style.removeProperty("--image-y");
+}
+
+const photoObserver = new IntersectionObserver(([entry]) => {
+  photoInView = entry.isIntersecting;
+  syncHeroMotion();
+}, { threshold: 0.15 });
+photoObserver.observe(photo);
+heroMotion.addEventListener("click", () => {
+  heroPaused = !heroPaused;
+  syncHeroMotion();
+});
+motionPreference.addEventListener("change", syncHeroMotion);
+document.addEventListener("visibilitychange", syncHeroMotion);
+syncHeroMotion();
+
 if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
   photo.addEventListener("pointermove", (event) => {
-    if (motionPreference.matches) return;
+    if (heroPaused || motionPreference.matches) return;
     const bounds = photo.getBoundingClientRect();
     const x = (event.clientX - bounds.left) / bounds.width - 0.5;
     const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-    photo.style.setProperty("--image-x", `${x * -21}px`);
-    photo.style.setProperty("--image-y", `${y * -19}px`);
+    photo.style.setProperty("--image-x", `${x * -29}px`);
+    photo.style.setProperty("--image-y", `${y * -23}px`);
   });
-  photo.addEventListener("pointerleave", () => {
-    photo.style.removeProperty("--image-x");
-    photo.style.removeProperty("--image-y");
-  });
+  photo.addEventListener("pointerleave", resetPhotoPosition);
 }
 
 function lorenzPath() {
