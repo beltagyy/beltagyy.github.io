@@ -1,131 +1,54 @@
-<!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Projects by Mohamed ElBeltagy" />
-  <meta name="author" content="Mohamed ElBeltagy" />
-  <title>Projects - Mohamed ElBeltagy</title>
-  <link rel="icon" href="cloud.png" />
-  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" />
-  <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <style>
-    body {
-      background-color: #0d0d0d;
-      color: #e8f5e9;
-      font-family: 'Muli', sans-serif;
-    }
-    .bg-primary {
-      background-color: #1b1f23 !important;
-    }
-    .text-primary {
-      color: #69f0ae !important;
-    }
-    a, a:hover {
-      color: #00e676;
-    }
-    .resume-section {
-      padding: 4rem 2rem;
-    }
-    .resume-section h2 {
-      color: #00e676;
-    }
-    .project-block {
-      margin-bottom: 3rem;
-      animation: fadeIn 1s ease-in-out;
-    }
-    .project-block:hover {
-      background-color: #1e1e1e;
-      border-left: 4px solid #00e676;
-      padding-left: 1rem;
-    }
-    .subheading {
-      color: #81c784;
-      font-size: 1.25rem;
-      font-weight: 600;
-    }
-    .social-icons a {
-      font-size: 1.5rem;
-      margin-right: 15px;
-      color: #81c784;
-      transition: transform 0.3s ease-in-out;
-    }
-    .social-icons a:hover {
-      color: #b9f6ca;
-      transform: scale(1.2);
-    }
-    footer {
-      border-top: 1px solid #333;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(30px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cloud engineering and automation projects by Mohamed ElBeltagy.">
+  <meta name="theme-color" content="#101311">
+  <title>Project Archive | Mohamed ElBeltagy</title>
+  <link rel="canonical" href="https://beltagyy.github.io/index2.html">
+  <link rel="icon" href="cloud.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio-assets/site.css">
 </head>
-<body id="page-top">
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="index.html">Mohamed ElBeltagy</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#education">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link active" href="#projects">Projects</a></li>
-        </ul>
-      </div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav-inner archive-nav">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">ME</span>Mohamed ElBeltagy</a>
+      <a class="nav-contact" href="./#work">Back to selected work</a>
     </div>
-  </nav>
-
-  <div class="container mt-5 pt-5">
-    <section class="resume-section" id="projects">
-      <div class="resume-section-content">
-        <h2 class="mb-5">Featured Projects</h2>
-
-        <div class="project-block">
-          <div class="subheading mb-2">Multi-Cloud Compliance Automation Platform</div>
-          <p>Designed and deployed a compliance platform across AWS, Azure, and GCP using Python, Terraform, and Sentinel. Enforced CIS and GDPR controls, integrated with GitLab CI/CD to validate infrastructure before deployment, reducing delivery risk by 45%.</p>
-        </div>
-
-        <div class="project-block">
-          <div class="subheading mb-2">Routii App Cloud Infrastructure</div>
-          <p>Built a full production-grade infrastructure using AWS, Docker, and Terraform. Automated deployment pipelines in Bitbucket and linked QA process with Jira and TestRail to ensure seamless delivery and traceability of all application updates.</p>
-        </div>
-
-        <div class="project-block">
-          <div class="subheading mb-2">Nano Risk Management System</div>
-          <p>Developed core modules for a risk management tool with Flask, SQLite, and JavaScript on AWS. Features included risk dashboards, alerting, and Kubernetes-based deployment pipeline with container orchestration.</p>
-        </div>
-
-        <div class="project-block">
-          <div class="subheading mb-2">Automated ML Prediction API</div>
-          <p>Developed a Flask-based ML model API served via Azure App Services behind NGINX. Used Python and JSON to return real-time prediction results, with integrated logging and security features for production use.</p>
-        </div>
-
-        <div class="project-block">
-          <div class="subheading mb-2">S3 File Age Monitor + Slack Integration</div>
-          <p>Lambda function to scan S3 buckets for outdated files, deletions, or restorations. Sends real-time notifications to Slack using Webhooks. Optimized for scheduled audits and compliance tracking.</p>
-        </div>
-
-        <div class="project-block">
-          <div class="subheading mb-2">Centralized EC2 Inventory System</div>
-          <p>Python-based scheduler that queries all AWS accounts' EC2 data, generates CSV reports, stores them in S3, and emails via SES. Fully automated and designed for daily cross-account visibility.</p>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <footer class="text-center p-4">
-    <p class="text-muted mb-0">&copy; Mohamed ElBeltagy 2025 — All rights reserved.</p>
+  </header>
+  <main id="main" class="section shell archive">
+    <header class="section-header" id="projects">
+      <div><p class="eyebrow">Cloud engineering and automation</p><h1>Project archive.</h1></div>
+    </header>
+    <div class="project-grid">
+        <article class="project">
+          <div class="project-body"><span class="meta">CLOUD GOVERNANCE</span><h3>Multi-cloud Compliance Automation</h3><p>Built CI/CD checks with Python, Terraform, and Sentinel to validate infrastructure against CIS and GDPR controls across AWS, Azure, and GCP.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-body"><span class="meta">CLOUD INFRASTRUCTURE</span><h3>Routii App Infrastructure</h3><p>Built AWS infrastructure with Docker and Terraform. Automated delivery in Bitbucket and connected QA to Jira and TestRail so releases could be traced.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-body"><span class="meta">BACKEND ENGINEERING</span><h3>Nano Risk Management System</h3><p>Built Flask and SQLite modules for risk dashboards and alerts, with a Kubernetes deployment pipeline.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-body"><span class="meta">MACHINE LEARNING</span><h3>ML Prediction API</h3><p>Served pre-trained models from a Flask API on Azure App Service behind NGINX, with production logging.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-body"><span class="meta">EVENT AUTOMATION</span><h3>S3 File Activity Monitor</h3><p>Built a Lambda function that tracks stale, deleted, or restored S3 objects and sends Slack notifications.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-body"><span class="meta">CLOUD OPERATIONS</span><h3>Centralized EC2 Inventory</h3><p>Automated EC2 inventory across AWS accounts with Python. The workflow stores CSV reports in S3 and delivers them through SES.</p></div>
+        </article>
+    </div>
+  </main>
+  <footer class="shell footer">
+    <span>Mohamed ElBeltagy</span>
+    <div><a href="https://github.com/beltagyy">GitHub</a><a href="./#contact">Contact</a></div>
   </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
